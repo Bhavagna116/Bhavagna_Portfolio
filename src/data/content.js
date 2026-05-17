@@ -1,73 +1,73 @@
 export const projects = [
   {
-    title: 'Face Recognition Attendance',
-    description: 'Real-time, multi-branch authentication using facial embeddings and anti-spoofing.',
-    tags: ['OpenCV', 'Python', 'Deep Learning'],
+    title: 'TrustScore Platform',
+    description: 'A Multi-Source Data Scraping and Trust Scoring application that analyzes credibility across domains.',
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Python', 'BeautifulSoup'],
     liveUrl: null,
-    sourceUrl: 'https://github.com/Aravind56565657/Face_attendace_system',
+    sourceUrl: 'https://github.com/Bhavagna116',
   },
   {
-    title: 'Emotion Analysis AI',
-    description: '92.5% accuracy in multi-class emotion detection with scalable inference.',
-    tags: ['NLP', 'PyTorch', 'Transformers'],
+    title: 'Live Mood Beats',
+    description: 'Real-time emotion detection application that recommends Spotify tracks based on user mood via webcam.',
+    tags: ['React', 'Python', 'FastAPI', 'OpenCV', 'Spotify API'],
     liveUrl: null,
-    sourceUrl: '#',
+    sourceUrl: 'https://github.com/Bhavagna116',
   },
   {
-    title: 'Job Portal',
-    description: 'A full-stack job listing platform with user authentication, role-based access, job posting, application tracking, and responsive UI for seamless recruitment management.',
-    tags: ['React', 'Node.js', 'Express', 'MongoDB', 'JWT'],
-    liveUrl: 'https://job-portal-2bq3.vercel.app/',
-    sourceUrl: 'https://github.com/Aravind56565657/job-portal',
-  },  
-  {
-    title: 'Document Extraction',
-    description: 'Intelligent parser for structured data extraction from complex PDF layouts.',
-    tags: ['OCR', 'LayoutLM', 'Python'],
+    title: 'Nistula Messaging',
+    description: 'Production-ready FastAPI backend for an AI-driven hotel guest messaging platform with intent classification.',
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'Anthropic Claude', 'Pydantic v2'],
     liveUrl: null,
-    sourceUrl: 'https://github.com/Aravind56565657/Doc-to-Data',
+    sourceUrl: 'https://github.com/Bhavagna116',
   },
   {
-    title: 'Smart Notifier',
-    description: 'Auto-classifies and summarizes emails to Telegram in real-time.',
-    tags: ['Automation', 'Telegram Bot API', 'NLP'],
+    title: 'SafeStay Management',
+    description: 'A comprehensive hotel surveillance and management architecture with real-time tracking.',
+    tags: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Tailwind CSS'],
     liveUrl: null,
-    sourceUrl: '#',
+    sourceUrl: 'https://github.com/Bhavagna116',
   },
 ]
 
 export const skillGroups = [
-  { title: 'Frontend & UI', skills: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Vite', 'Next.js'] },
-  { title: 'AI & Intelligence', skills: ['Python', 'TensorFlow', 'LangChain', 'OpenAI API', 'RAG Systems', 'Hugging Face'] },
-  { title: 'Backend & Core', skills: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'REST APIs', 'C++'] },
-  { title: 'DevOps & Tools', skills: ['Git', 'Docker', 'AWS', 'Linux', 'Figma', 'Postman'] },
+  { 
+    title: 'Frontend Engineering', 
+    skills: ['React', 'Next.js 14+', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Redux', 'Zustand', 'HTML/CSS'] 
+  },
+  { 
+    title: 'Backend & APIs', 
+    skills: ['Python', 'FastAPI', 'Node.js', 'Express', 'RESTful APIs', 'GraphQL', 'WebSockets', 'Microservices'] 
+  },
+  { 
+    title: 'AI / Machine Learning', 
+    skills: ['Machine Learning', 'Computer Vision', 'OpenCV', 'Anthropic Claude', 'LangChain', 'RAG', 'Jupyter', 'NLP'] 
+  },
+  { 
+    title: 'Data & Cloud', 
+    skills: ['PostgreSQL', 'MongoDB', 'Supabase', 'Redis', 'Vercel', 'Render', 'Docker', 'AWS Basic'] 
+  },
+  { 
+    title: 'Professional & Soft Skills', 
+    skills: ['Communication', 'Problem Solving', 'Critical Thinking', 'Time Management', 'Leadership', 'Team Collaboration'] 
+  },
 ]
 
-/**
- * Certifications – add image paths for each cert.
- * Place images in public/certificates/ (e.g. public/certificates/aicte-bootcamp.jpg)
- */
 export const certifications = [
-  { title: 'AICTE Bootcamp', issuer: 'AICTE', image: '/certificates/Aicte-bootcamp.jpg' },
-  { title: 'AICTE Bootcamp Volunteer', issuer: 'AICTE', image: '/certificates/Aicte-Bootcamp-volunteer.jpg' },
-  { title: 'AI Internship', issuer: '4SightAI', image: '/certificates/AI-Intern.jpg' },
-  { title: 'C Programming', issuer: 'Technical', image: '/certificates/C-language.jpg' },
-  { title: 'Smart Idea Challenge', issuer: 'Innovation Contest', image: '/certificates/smart-idea-challenge.jpg' },
-  { title: 'Smart Irrigation Project', issuer: 'Engineering Project', image: '/certificates/smart-irrigation.jpg' },
-  { title: 'Student Coordinator', issuer: 'Leadership', image: '/certificates/student-coordinator.jpg' },
+  { title: 'Python Intern DRDO', issuer: 'DRDO', image: '/certificates/DRDO-Internship.jpg' },
+  { title: 'AWS Intern AI-ML', issuer: 'Amazon Web Services', image: '/certificates/AI-ML-Internship.jpg' },
+  { title: 'Android Developer', issuer: 'Remote Internship', image: '/certificates/Android-Developer.jpg' },
+  { title: 'Java Fullstack Engineer', issuer: 'Ebyte Infotech', image: '/certificates/Java-Fullstack-Engineer.jpg' },
+  { title: 'NAREDCO Certification', issuer: 'NAREDCO', image: '/certificates/NAREDCO.jpg' },
+  { title: 'Joint Secretary', issuer: 'SICo', image: '/certificates/Joint-Secratary.jpg' },
 ]
 
-/**
- * Beyond the Code – personal narrative, philosophy, interests.
- * Edit to reflect your story.
- */
 export const about = {
   mission:
-    "I build systems that think, adapt, and scale — but I believe the best engineers are shaped by curiosity beyond the screen.",
+    "I'm a computer science undergraduate driven by the curiosity to blend AI/ML intelligence with robust full-stack architectures. I specialize in engineering scalable systems that solve complex problems.",
   education: {
-    degree: "B.Tech in CSE (Data Science)",
-    college: "RVR & JC College of Engineering",
-    cgpa: "8.6",
+    degree: "B.Tech (CSO)",
+    college: "R.V.R. & J.C. Engineering College, Andhra Pradesh",
+    cgpa: "6.86",
   },
   focus: [
     "Large language models & agentic workflows",
@@ -76,19 +76,19 @@ export const about = {
   ],
   drive: [
     {
+      icon: "⚛️",
+      title: "Clean Code",
+      text: "Readable, maintainable & elegant. I focus on impact over hype.",
+    },
+    {
+      icon: "🤖",
+      title: "AI & ML",
+      text: "Intelligent systems & LLMs. Bridging the gap between research and production.",
+    },
+    {
       icon: "🚀",
-      title: "Impact over hype",
-      text: "I care about solving real problems — from attendance automation to document extraction — not chasing buzzwords.",
-    },
-    {
-      icon: "📚",
-      title: "Learn in public",
-      text: "Teaching clarifies thinking. I share what I build and learn to stay accountable and help others grow.",
-    },
-    {
-      icon: "⚡",
-      title: "Ship fast, iterate smarter",
-      text: "Done is better than perfect. I focus on getting working solutions out, then improving based on feedback.",
+      title: "Startup Mindset",
+      text: "Building for scale & impact. Clear communication & teamwork.",
     },
   ],
   beyond: {
@@ -101,34 +101,96 @@ export const about = {
   },
 }
 
-export const positions = [
+export const experiences = [
   {
-    title: 'Student Coordinator',
-    org: 'College Fests & Cultural Events',
-    description: 'Organized college fests and cultural events, managing logistics, planning, and execution to enhance student engagement.',
+    title: 'SAP Intern',
+    org: 'Ebyte Infotech',
+    period: 'Present',
+    location: 'Remote / On-site',
+    description: [
+      'Gained practical experience in enterprise application development and system configuration.',
+      'Applied problem-solving and debugging skills to enhance system reliability and support business operations.'
+    ],
+    tags: ['SAP', 'Enterprise Architecture', 'Debugging', 'Workflow Optimization']
   },
   {
-    title: 'Member',
-    org: 'Student Integrated Committee',
-    description: 'Actively contributed to student welfare initiatives and supported event coordination and campus activities.',
+    title: 'B.Tech (CSO)',
+    org: 'R.V.R. & J.C. Engineering College',
+    period: '2022 - Present',
+    location: 'Guntur, Andhra Pradesh',
+    description: [
+      'Pursuing Computer Science and Engineering with a focus on cutting-edge software development.',
+      'Secured First class (6.86 CGPA) and actively leading technical and cultural activities.'
+    ],
+    tags: ['Computer Science', 'Software Engineering', 'AI & ML', 'Algorithms']
+  },
+  {
+    title: 'Python Intern',
+    org: 'DRDO',
+    period: 'May – July 2025',
+    location: 'Defence Research and Development Organisation',
+    description: [
+      'Developed an automated testing and data analysis platform in Python for avionics OBC systems.',
+      'Built scalable modules and optimized workflows to enhance system efficiency.'
+    ],
+    tags: ['Python', 'Data Analysis', 'Automated Testing', 'Systems Validation']
+  },
+  {
+    title: 'UI/UX Intern - Android Developer',
+    org: 'Remote Internship',
+    period: 'July – Sep 2025',
+    location: 'Remote',
+    description: [
+      'Built scalable Android applications using Java/Kotlin with Firebase integration.',
+      'Designed user-friendly UI/UX and significantly improved overall app performance.'
+    ],
+    tags: ['Android', 'Java', 'Kotlin', 'Firebase', 'UI/UX', 'REST API']
+  },
+  {
+    title: 'AWS Intern AI-ML',
+    org: 'Amazon Web Services',
+    period: 'April – June 2025',
+    location: 'Remote',
+    description: [
+      'Built scalable ML pipelines using Python and AWS SageMaker for text analytics.',
+      'Integrated AWS services (S3, Lambda) to automate data processing.'
+    ],
+    tags: ['AWS', 'SageMaker', 'Python', 'Machine Learning', 'S3', 'Lambda']
+  }
+]
+
+export const positions = [
+  {
+    role: 'Joint Secretary',
+    org: 'Student Integrated Committee (SICo)',
+    desc: 'Organised more than 100+ Cultural and Technical Events.',
+  },
+  {
+    role: 'Marketing Lead',
+    org: 'Google Developers Group (GDG)',
+    desc: 'Represented Google Events in our College.',
+  },
+  {
+    role: 'Active Member',
+    org: 'CODEX Club',
+    desc: 'Organized and participated in Technical Events in department wise.',
   },
 ]
 
 export const navLinks = [
   { label: 'About', href: '#about' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Work', href: '#projects' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Certifications', href: '#certifications' },
-  { label: 'Leadership', href: '#leadership' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ]
 
-/** Profile photo path - place your image in public/profile.jpg */
 export const profileImage = '/profile.jpg'
 
 export const contact = {
-  email: 'aravindkumar23567@gmail.com',
-  linkedIn: 'https://www.linkedin.com/in/aravind-kumar-maradana-209061290/',
-  github: 'https://github.com/Aravind56565657',
+  email: 'bhavagnaamarthaluri@gmail.com',
+  linkedIn: 'https://www.linkedin.com/in/bhavagna-amarthaluri/',
+  github: 'https://github.com/Bhavagna116',
+  whatsapp: 'https://wa.me/919494582579',
 }
+

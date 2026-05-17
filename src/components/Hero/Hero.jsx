@@ -26,17 +26,20 @@ export default function Hero() {
       <div className="hero-bg" aria-hidden="true" />
       <div className="hero-inner wrap">
         <div className="hero-content">
-          <p className="hero-greeting animate-hero" ref={contentRef}>
+          <div className="hero-available animate-hero" ref={contentRef}>
+            <span className="status-dot"></span> Available for New Opportunities
+          </div>
+          <p className="hero-greeting animate-hero">
             Hello, I'm
           </p>
           <h1 className="hero-title animate-hero" ref={titleRef}>
-            Aravind Kumar
+            BHAVAGNA SRI CHANDRA
           </h1>
           <p className="hero-subtitle animate-hero" ref={subtitleRef}>
-            Architecting the Future of AI
+            Software Engineer & Architect
           </p>
           <p className="hero-tagline animate-hero" ref={taglineRef}>
-            Bridging the gap between analytical AI and immersive web interfaces.
+            AI Enthusiast | Bridging the gap between complex AI/ML research and production-grade software. Engineering scalable, secure, and intelligent systems that define the future of technology.
           </p>
           <div className="hero-actions animate-hero" ref={actionsRef}>
             <a href="#projects" className="btn btn-primary">
@@ -52,7 +55,7 @@ export default function Hero() {
             <div className="hero-profile-ring" />
             <div className={`hero-profile-flip ${flipped ? 'flipped' : ''}`}>
               <div className="hero-profile-front">
-                <span>AK</span>
+                <span>BS</span>
               </div>
               <div className="hero-profile-back">
                 {imageError ? (
@@ -60,7 +63,7 @@ export default function Hero() {
                 ) : (
                   <img
                     src={profileImage}
-                    alt="Aravind Kumar"
+                    alt="BHAVAGNA SRI CHANDRA"
                     onError={() => setImageError(true)}
                   />
                 )}
@@ -69,16 +72,16 @@ export default function Hero() {
           </div>
           <div className="hero-stats animate-hero" ref={statsRef}>
             <div className="hero-stat">
-              <span className="hero-stat-value">8.6</span>
+              <span className="hero-stat-value">6.86</span>
               <span className="hero-stat-label">CGPA</span>
             </div>
             <div className="hero-stat">
-              <span className="hero-stat-value">10+</span>
-              <span className="hero-stat-label">Projects</span>
+              <span className="hero-stat-value">12+</span>
+              <span className="hero-stat-label">Repos</span>
             </div>
             <div className="hero-stat">
-              <span className="hero-stat-value">AI</span>
-              <span className="hero-stat-label">Intern</span>
+              <span className="hero-stat-value">10+</span>
+              <span className="hero-stat-label">Skills</span>
             </div>
           </div>
         </div>

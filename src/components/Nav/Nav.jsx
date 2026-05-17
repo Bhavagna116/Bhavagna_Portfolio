@@ -22,7 +22,7 @@ export default function Nav() {
   return (
     <nav className={`nav-bar ${isOpen ? 'nav-open' : ''}`} ref={navRef}>
       <div className="wrap">
-        <a href="#" className="nav-logo" onClick={() => setIsOpen(false)}>Aravind Kumar</a>
+        <a href="#" className="nav-logo" onClick={() => setIsOpen(false)}>BS.</a>
 
         <button
           className="nav-burger"
